@@ -8,7 +8,7 @@ End users:
 
 Requirements:
 * a
-- a
+-- a
 
 Implications:
 
