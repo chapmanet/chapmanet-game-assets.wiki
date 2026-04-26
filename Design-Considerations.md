@@ -7,7 +7,7 @@ End users:
 
 
 Requirements:
-* Basic boat shape
+** Basic boat shape
  Curved
  About 1:3 width to length ratio
  Not very tall
