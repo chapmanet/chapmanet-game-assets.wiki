@@ -19,17 +19,17 @@ Requirements:
 * Boat tilting forwards and backwards and moving up and down
 * Movement of objects in boats (e.g. flag waving, lantern swinging)
 
-** Animation for rowing
+3. Animation for rowing
 * Similar to bobbing, but the boat tilts more slowly
 * Oars rowing
 
-** Decorations
+4. Decorations
 * A small mast at the back with a lantern and flag
 * A bowsprit (the thing that sticks off the front of a boat)
 * Oars with holders
 
 
-3. Textures
+5. Textures
 * Basic solid colours
 * More details if there is time, with planks of wood and nails
 
