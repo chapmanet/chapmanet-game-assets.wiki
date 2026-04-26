@@ -1,10 +1,12 @@
 Design Considerations
 
 Overview:
-I am going to make a pirate rowboat.
+I am going to make a pirate rowboat, with decorations such as a flag, and animations for bobbing in the water and rowing.
 
 End users:
+People who enjoy the pirate theme/style.
 
+I will
 
 Requirements:
 1. Basic boat shape
@@ -35,5 +37,14 @@ Requirements:
 
 Implications:
 
-* Intellectual property
-This means that something that someone creates is owned by them, and no one else can use it. I will address this by not using anyone else's creations.
+1. Intellectual property
+* This means that something that someone creates is owned by them, and no one else can use it. I will address this by not relying on anyone else's creations, such as models or images to create my model, and I will instead use a range of images for reference and make sure that my model is not too similar to any specific one of them.
+
+2. Aesthetics
+* 
+
+3.Functionality 
+* 
+
+4. Usability
+* 
