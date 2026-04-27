@@ -6,7 +6,7 @@ I am going to make a pirate rowboat, with decorations such as a flag, and animat
 End users:
 People who enjoy the pirate theme/style.
 
-I will
+I will make sure that the boat fits this style with things like wear and dirtyness, and decorations to the boat that fit it like a pirate flag.
 
 Requirements:
 1. Basic boat shape
