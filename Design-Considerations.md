@@ -43,7 +43,7 @@ Implications:
 2. Aesthetics
 * 
 
-3.Functionality 
+3. Functionality 
 * 
 
 4. Usability
